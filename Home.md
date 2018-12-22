@@ -1,3 +1,3 @@
 SCMapper - supercollider mapping
 ====
-[[Wiki Snippets]]
+[[Wiki Page Snippets]]
