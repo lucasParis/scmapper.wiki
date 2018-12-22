@@ -1,5 +1,6 @@
 - [ ] split into files: synthdefs, library (?)
 - [ ] modularise TD components
+- [ ] test a patch with open stage control
 
 - [ ] pbinds: wait for fadeout/last sound before stopping Bus
 - [ ] check if different postfixes from single control works
