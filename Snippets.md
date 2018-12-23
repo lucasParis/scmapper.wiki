@@ -14,10 +14,16 @@
 ```
 ~mapper.sendSignal(\groupname, \name, signal);
 ```
-##### Sending synthdef modulations to TD
+##### Sending synthdef signals to TD
 ```
 \replyID, ~mapper.newID(\groupname, numChannels, \l1_synthName)
 ```
+
+##### Sending synthdef signals to TD with sequenced overlap
+```
+\replyID, ~mapper.newIDOverlap(\groupname, poly, overlap, \l1_synthName)
+```
+
 
 ##### Pattern Module
 ```
