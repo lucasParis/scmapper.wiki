@@ -1,11 +1,12 @@
 - [x] modularise TD components
-- [ ] split into files: synthdefs, library (?)
+- [x] **TD:** fix error from empty parameter (was actually missing OSC in nodes...)
+- [ ] _ongoing_ split into files: synthdefs, library...
+- [ ] split scmapper into multiple classes: parameter, group, 
+- [ ] rewrite mapper to not have to specify everywhere `\group`
+- [ ] **TD:** add template for iteration
 - [ ] test a patch with open stage control
 - [ ] add a check for `NetAddr.langPort == 57120`, of invalid add warning or something
-- [ ] **TD:** add template for iteration
-- [ ] **TD:** fix error from empty parameter
 - [ ] add`~mapper.newIDAlt(\group, channels, alternations, \instrument)` `Pseq(~mapper.newID(\test, 4, \l1_simpleSines).clump(2), inf)`
-- [ ] rewrite mapper to not have to specify everywhere `\group`
 <br/>
 
 - [ ] pbinds: wait for fadeout/last sound before stopping Bus
