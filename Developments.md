@@ -1,6 +1,7 @@
+- [x] modularise TD components
 - [ ] split into files: synthdefs, library (?)
-- [ ] modularise TD components
 - [ ] test a patch with open stage control
+- [ ] add a check for `NetAddr.langPort == 57120`, of invalid add warning or something
 
 - [ ] pbinds: wait for fadeout/last sound before stopping Bus
 - [ ] check if different postfixes from single control works
