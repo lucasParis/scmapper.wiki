@@ -10,6 +10,7 @@
 - [ ] shortcut to automagically get arguments of current UGEN and default and write them all out
 <br/>
 
+- [ ] go through all places where `ctrlrs` is used and make it cross-compatible with open-stage-control and lemur
 - [ ] for replyID, find a way to reduce array size if voice count is reduced?
 - [ ] pbinds: wait for fadeout/last sound before stopping Bus
 - [ ] check if different postfixes from single control works
