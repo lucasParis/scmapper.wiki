@@ -4,6 +4,8 @@
 - [ ] add a check for `NetAddr.langPort == 57120`, of invalid add warning or something
 - [ ] **TD:** add template for iteration
 - [ ] **TD:** fix error from empty parameter
+- [ ] add`~mapper.newIDAlt(\group, channels, alternations, \instrument)` `Pseq(~mapper.newID(\test, 4, \l1_simpleSines).clump(2), inf)`
+- [ ] rewrite mapper to not have to specify everywhere `\group`
 
 
 - [ ] pbinds: wait for fadeout/last sound before stopping Bus
