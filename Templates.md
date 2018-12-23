@@ -13,7 +13,5 @@
 ~mapper.newPGroup(\test, ~pat, 0);
 
 {~here.sendMsg("/test/pctrl/play/x", 1);}.defer(1.2);//play pattern
-
 )
-
 ```
