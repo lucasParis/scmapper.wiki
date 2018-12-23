@@ -2,6 +2,9 @@
 - [ ] split into files: synthdefs, library (?)
 - [ ] test a patch with open stage control
 - [ ] add a check for `NetAddr.langPort == 57120`, of invalid add warning or something
+- [ ] **TD:** add template for iteration
+- [ ] **TD:** fix error from empty parameter
+
 
 - [ ] pbinds: wait for fadeout/last sound before stopping Bus
 - [ ] check if different postfixes from single control works
