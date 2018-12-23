@@ -7,6 +7,7 @@
 - [ ] test a patch with open stage control
 - [ ] add a check for `NetAddr.langPort == 57120`, of invalid add warning or something
 - [ ] add`~mapper.newIDAlt(\group, channels, alternations, \instrument)` `Pseq(~mapper.newID(\test, 4, \l1_simpleSines).clump(2), inf)`
+- [ ] shortcut to automagically get arguments of current UGEN and default and write them all out
 <br/>
 
 - [ ] pbinds: wait for fadeout/last sound before stopping Bus
