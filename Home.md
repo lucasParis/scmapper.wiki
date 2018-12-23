@@ -5,3 +5,5 @@ SCMapper - supercollider mapping
 [[Developments]]
 
 [[Templates]]
+
+[[Changes]]
