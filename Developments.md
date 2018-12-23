@@ -6,7 +6,7 @@
 - [ ] **TD:** fix error from empty parameter
 - [ ] add`~mapper.newIDAlt(\group, channels, alternations, \instrument)` `Pseq(~mapper.newID(\test, 4, \l1_simpleSines).clump(2), inf)`
 - [ ] rewrite mapper to not have to specify everywhere `\group`
-
+<br/>
 
 - [ ] pbinds: wait for fadeout/last sound before stopping Bus
 - [ ] check if different postfixes from single control works
