@@ -4,7 +4,6 @@
 - [ ] comment/refactor fall code _(1/3 done)_
 - [ ] split scmapper into multiple classes: parameter, group, 
 - [ ] rewrite mapper to not have to specify everywhere `\group`
-- [ ] **TD:** add template for iteration
 - [ ] test a patch with open stage control
 - [ ] add a check for `NetAddr.langPort == 57120`, of invalid add warning or something
 - [ ] add`~mapper.newIDAlt(\group, channels, alternations, \instrument)` `Pseq(~mapper.newID(\test, 4, \l1_simpleSines).clump(2), inf)`
@@ -21,6 +20,13 @@
 - [ ] sending audio between groups
 - [ ] route everything to a master bus
 - [ ] make it surround/quad capable 
+
+<br/>
+
+### TouchDesigner
+
+- [ ] **TD:** add template for iteration
+
 <br/>
 
 - [ ] for replyID, find a way to reduce array size if voice count is reduced?
