@@ -12,7 +12,7 @@
 
 <br/>
 
-# architecture
+### architecture
 
 - [ ] add option to have multiple busses in one group
 - [ ] make functions for play/stop/presets etc... for future UI and automatisation
