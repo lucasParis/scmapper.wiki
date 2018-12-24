@@ -1,13 +1,14 @@
 - [x] modularise TD components
 - [x] **TD:** fix error from empty parameter (was actually missing OSC in nodes...)
 - [x] add`~mapper.newIDAlt(\group, channels, alternations, \instrument)` `Pseq(~mapper.newID(\test, 4, \l1_simpleSines).clump(2), inf)`
+- [x] remove `+/+` everywhere, buggy on windows
 
 <br/>
 
 - [ ] _ongoing_ split into files: synthdefs, library...
 - [ ] comment/refactor fall code _(1/3 done)_
 - [ ] port changes dones on PC
-- [ ] remove `+/+` everywhere, buggy on windows
+
 - [ ] check if different postfixes from single control works
 - [ ] test a patch with open stage control
 - [ ] add a check for `NetAddr.langPort == 57120`, if invalid add warning or something
