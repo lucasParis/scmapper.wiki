@@ -54,4 +54,5 @@
 - [ ] **metactrl:** shiftall up/down, randomize all
 - [ ] **metactrl:** automatic trajectory (different easings) over X time
 - [ ] **metactrl:** represent all controls as XY or single multifader
+- [ ] **metactrl:** load presets in fractional steps, with fader weight or in sequence (one parameter delayed from the last)
 - [ ] **architecture:** make a diagram of current library
