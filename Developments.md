@@ -20,6 +20,7 @@
 - [ ] *modularity* sending audio between groups
 - [ ] *modularity* route everything to a master bus
 - [ ] make it surround/quad capable 
+- [ ] ctrlr loading menu - gather groups names in datastructure and send them automatically `scmapper.sendLoadData`
 
 <br/>
 
