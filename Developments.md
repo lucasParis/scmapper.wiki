@@ -34,6 +34,7 @@
 ### TouchDesigner
 
 - [ ] **TD:** add template for iteration
+- [ ] **TD:** optimize morphing presets, use internal memory and chops
 
 <br/>
 
