@@ -5,8 +5,6 @@
 - [ ] add a check for `NetAddr.langPort == 57120`, if invalid add warning or something
 - [ ] shortcut to automagically get arguments of current UGEN and default and write them all out
 
-<br/>
-
 ### architecture
 
 - [ ] split scmapper into multiple classes: group, parameter,
@@ -21,8 +19,6 @@
 - [ ] ctrlr loading menu - gather groups names in datastructure and send them automatically `.sendLoadData`. tagged: todo pass2
 - [ ] presets, modifiable preset directory, don't hardcode
 - [ ] set ctrl, forward to touch designer chops `[\touchAddr]` add a control receiving node in TD
-
-<br/>
 
 ### TouchDesigner
 
