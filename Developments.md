@@ -1,11 +1,3 @@
-- [x] modularise TD components
-- [x] **TD:** fix error from empty parameter (was actually missing OSC in nodes...)
-- [x] add`~mapper.newIDAlt(\group, channels, alternations, \instrument)` `Pseq(~mapper.newID(\test, 4, \l1_simpleSines).clump(2), inf)`
-- [x] remove `+/+` everywhere, buggy on windows
-- [x] port changes done on PC
-
-<br/>
-
 - [ ] _ongoing_ split into files: synthdefs, library...
 - [ ] comment/refactor fall code _(1/2 done)_
 - [ ] check if different postfixes from single control works
@@ -56,3 +48,10 @@
 - [ ] **metactrl:** represent all controls as XY or single multifader
 - [ ] **metactrl:** load presets in fractional steps, with fader weight or in sequence (one parameter delayed from the last)
 - [ ] **architecture:** make a diagram of current library
+
+### Done
+- [x] modularise TD components
+- [x] **TD:** fix error from empty parameter (was actually missing OSC in nodes...)
+- [x] add`~mapper.newIDAlt(\group, channels, alternations, \instrument)` `Pseq(~mapper.newID(\test, 4, \l1_simpleSines).clump(2), inf)`
+- [x] remove `+/+` everywhere, buggy on windows
+- [x] port changes done on PC
