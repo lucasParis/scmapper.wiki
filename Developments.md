@@ -28,6 +28,7 @@
 - [ ] *modularity* route everything to a master bus
 - [ ] make it surround/quad capable 
 - [ ] ctrlr loading menu - gather groups names in datastructure and send them automatically `.sendLoadData`. tagged: todo pass2
+- [ ] presets, modifiable preset directory, don't hardcode
 
 <br/>
 
