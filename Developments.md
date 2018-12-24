@@ -19,8 +19,9 @@
 
 ### architecture
 
-- [ ] split scmapper into multiple classes: parameter, group, 
+- [ ] split scmapper into multiple classes: group, parameter,
 - [ ] rewrite mapper to not have to specify everywhere `\group`
+- [ ] make a universal set function, for preset load, osc, midi... etc
 - [ ] make functions for play/stop/presets etc... for future UI and automatisation
 - [ ] *modularity* add option to have multiple busses in one group
 - [ ] go through all places where `ctrlrs` is used and make it cross-compatible with open-stage-control and lemur
@@ -29,7 +30,6 @@
 - [ ] make it surround/quad capable 
 - [ ] ctrlr loading menu - gather groups names in datastructure and send them automatically `.sendLoadData`. tagged: todo pass2
 - [ ] presets, modifiable preset directory, don't hardcode
-- [ ] make a universal set function, for preset load, osc, midi... etc
 - [ ] set ctrl, forward to touch designer chops `[\touchAddr]` add a control receiving node in TD
 
 <br/>
