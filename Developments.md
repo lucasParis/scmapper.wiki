@@ -2,18 +2,16 @@
 - [x] **TD:** fix error from empty parameter (was actually missing OSC in nodes...)
 - [x] add`~mapper.newIDAlt(\group, channels, alternations, \instrument)` `Pseq(~mapper.newID(\test, 4, \l1_simpleSines).clump(2), inf)`
 - [x] remove `+/+` everywhere, buggy on windows
+- [x] port changes done on PC
 
 <br/>
 
 - [ ] _ongoing_ split into files: synthdefs, library...
-- [ ] comment/refactor fall code _(1/3 done)_
-- [ ] port changes dones on PC
-
+- [ ] comment/refactor fall code _(1/2 done)_
 - [ ] check if different postfixes from single control works
 - [ ] test a patch with open stage control
 - [ ] add a check for `NetAddr.langPort == 57120`, if invalid add warning or something
 - [ ] shortcut to automagically get arguments of current UGEN and default and write them all out
-
 
 <br/>
 
@@ -43,7 +41,6 @@
 
 - [ ] for replyID, find a way to reduce array size if voice count is reduced?
 - [ ] pbinds: wait for fadeout/last sound before stopping Bus
-
 - [ ] autocreate control busses for pattern sequences? -> or only wanted ones
 - [ ] rewrite hardware mapping system
 - [ ] multiple notefx chaining
