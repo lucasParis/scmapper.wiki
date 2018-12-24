@@ -3,6 +3,7 @@
 - [x] add`~mapper.newIDAlt(\group, channels, alternations, \instrument)` `Pseq(~mapper.newID(\test, 4, \l1_simpleSines).clump(2), inf)`
 
 <br/>
+
 - [ ] _ongoing_ split into files: synthdefs, library...
 - [ ] comment/refactor fall code _(1/3 done)_
 - [ ] port changes dones on PC
