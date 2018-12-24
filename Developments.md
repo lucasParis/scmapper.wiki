@@ -2,8 +2,6 @@
 - [x] **TD:** fix error from empty parameter (was actually missing OSC in nodes...)
 - [ ] _ongoing_ split into files: synthdefs, library...
 - [ ] comment/refactor fall code _(1/3 done)_
-- [ ] split scmapper into multiple classes: parameter, group, 
-- [ ] rewrite mapper to not have to specify everywhere `\group`
 - [ ] test a patch with open stage control
 - [ ] add a check for `NetAddr.langPort == 57120`, of invalid add warning or something
 - [ ] add`~mapper.newIDAlt(\group, channels, alternations, \instrument)` `Pseq(~mapper.newID(\test, 4, \l1_simpleSines).clump(2), inf)`
@@ -13,12 +11,14 @@
 
 ### architecture
 
-- [ ] add option to have multiple busses in one group
+- [ ] split scmapper into multiple classes: parameter, group, 
+- [ ] rewrite mapper to not have to specify everywhere `\group`
+- [ ] *modularity* add option to have multiple busses in one group
 - [ ] make functions for play/stop/presets etc... for future UI and automatisation
 - [ ] check if different postfixes from single control works
 - [ ] go through all places where `ctrlrs` is used and make it cross-compatible with open-stage-control and lemur
-- [ ] sending audio between groups
-- [ ] route everything to a master bus
+- [ ] *modularity* sending audio between groups
+- [ ] *modularity* route everything to a master bus
 - [ ] make it surround/quad capable 
 
 <br/>
