@@ -32,7 +32,8 @@
 - [ ] routing from proxysynth to pbind
 - [ ] generic mixing/sculpting fx: lowpass, reverb... etc
 
-# metactrl
+### metactrl
+
 - [ ] **metactrl:** interpolating through preset list, with deviation
 - [ ] **metactrl:** action button, accumulates actions for simulteanous execution
 - [ ] **metactrl:** shiftall up/down, randomize all
