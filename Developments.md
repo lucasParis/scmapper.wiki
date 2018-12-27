@@ -1,6 +1,6 @@
 - [ ] _ongoing_ split into files: synthdefs, library...
 - [ ] comment/refactor fall code _(1/2 done)_
-- [ ] check if different postfixes from single control works
+- [ ] check if different postfixes from single control works, in allmap: `ctrlName = ctrlName + postfix`
 - [ ] test a patch with open stage control
 - [ ] add a check for `NetAddr.langPort == 57120`, if invalid add warning or something
 - [ ] shortcut to automagically get arguments of current UGEN and default and write them all out
