@@ -26,6 +26,7 @@
 - [ ] synchronise touchdesigner play/stop with controllers
 - [ ] ability to access methods of OSC (like play etc) through code
 - [ ] ability to map a function to a button (for complex changes or controlling other stuff...)
+- [ ] add variable for sendReply impulse frequency (currently 60)
 
 ### TouchDesigner
 
