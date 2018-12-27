@@ -41,6 +41,7 @@
 - [ ] multiple notefx chaining
 - [ ] routing from proxysynth to pbind
 - [ ] generic mixing/sculpting fx: lowpass, reverb... etc
+- [ ] automatically generate UI
 
 ### metactrl
 
