@@ -7,6 +7,7 @@
 
 ### architecture
 
+- [ ] seperate the functionality from the osc listeners, for example save/load ...etc
 - [ ] split scmapper into multiple classes: group, parameter,
 - [ ] rewrite mapper to not have to specify everywhere `\group`
 - [ ] make a universal set function, for preset load, osc, midi... etc
