@@ -4,6 +4,8 @@
 - [ ] test a patch with open stage control
 - [ ] add a check for `NetAddr.langPort == 57120`, if invalid add warning or something
 - [ ] shortcut to automagically get arguments of current UGEN and default and write them all out
+- [ ] does mapping a bus work with multichannel osc value? `pgroups[pGroupName][\ctrls][ctrlName][\bus].set(defaultValue.linlin(0,1,minMap,maxMap));//set default value, can it be array?
+`
 
 ### architecture
 
