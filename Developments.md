@@ -19,7 +19,7 @@
 - [ ] *modularity* route everything to a master bus
 - [ ] make it surround/quad capable 
 - [ ] ctrlr loading menu - gather groups names in datastructure and send them automatically `.sendLoadData`. 
-- [ ] get a pfunc for parameter already created to assign a second time
+- [ ] get a pfunc for parameter already created to assign a second time (doable by just storing pMap into variable?
 
 tagged: todo pass2
 - [ ] presets, modifiable preset directory, don't hardcode
