@@ -18,7 +18,10 @@
 - [ ] *modularity* sending audio between groups
 - [ ] *modularity* route everything to a master bus
 - [ ] make it surround/quad capable 
-- [ ] ctrlr loading menu - gather groups names in datastructure and send them automatically `.sendLoadData`. tagged: todo pass2
+- [ ] ctrlr loading menu - gather groups names in datastructure and send them automatically `.sendLoadData`. 
+- [ ] get a pfunc for parameter already created to assign a second time
+
+tagged: todo pass2
 - [ ] presets, modifiable preset directory, don't hardcode
 - [ ] set ctrl, forward to touch designer chops `[\touchAddr]` add a control receiving node in TD
 - [ ] unmap twister if it's getting remapped
