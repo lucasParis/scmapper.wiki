@@ -1,12 +1,9 @@
+### Tests
 - [ ] check if different postfixes from single control works, in allmap: `ctrlName = ctrlName + postfix`
 - [ ] test a patch with open stage control
-- [ ] add a check for `NetAddr.langPort == 57120`, if invalid add warning or something
-- [ ] shortcut to automagically get arguments of current UGEN and default and write them all out
-- [ ] does mapping a bus work with multichannel osc value? `pgroups[pGroupName][\ctrls][ctrlName][\bus].set(defaultValue.linlin(0,1,minMap,maxMap));//set default value, can it be array?
-`
 
 ### architecture
-
+- [ ] add a check for `NetAddr.langPort == 57120`, if invalid add warning or something
 - [ ] seperate the functionality from the osc listeners, for example save/load ...etc
 - [ ] split scmapper into multiple classes: group, parameter,
 - [ ] rewrite mapper to not have to specify everywhere `\group`
@@ -19,15 +16,16 @@
 - [ ] make it surround/quad capable 
 - [ ] ctrlr loading menu - gather groups names in datastructure and send them automatically `.sendLoadData`. 
 - [ ] get a pfunc for parameter already created to assign a second time (doable by just storing pMap into variable?
+- [ ] new busMapping asMap Synthdef system (for min/max range and add to Pfunc?)
 
 tagged: todo pass2
 - [ ] presets, modifiable preset directory, don't hardcode
-- [ ] set ctrl, forward to touch designer chops `[\touchAddr]` add a control receiving node in TD
 - [ ] unmap twister if it's getting remapped
 - [ ] synchronise touchdesigner play/stop with controllers
 - [ ] ability to access methods of OSC (like play etc) through code
 - [ ] ability to map a function to a button (for complex changes or controlling other stuff...)
 - [ ] add variable for sendReply impulse frequency (currently 60)
+
 
 ### TouchDesigner
 
@@ -35,7 +33,7 @@ tagged: todo pass2
 - [ ] **TD:** optimize morphing presets, use internal memory and chops
 
 ### other
-
+- [ ] editor shortcut to automagically get arguments of current UGEN and default values and write them all out
 - [ ] for replyID, find a way to reduce array size if voice count is reduced?
 - [ ] pbinds: wait for fadeout/last sound before stopping Bus
 - [ ] autocreate control busses for pattern sequences? -> or only wanted ones
@@ -57,6 +55,7 @@ tagged: todo pass2
 - [ ] **architecture:** make a diagram of current library
 
 ### Done
+- [x] does mapping a bus work with multichannel osc value? `pgroups[pGroupName][\ctrls][ctrlName][\bus].set(defaultValue.linlin(0,1,minMap,maxMap));//set default value, can it be array?`
 - [ ] _ongoing_ split into files: synthdefs, library...
 - [x] comment/refactor fall code _(1/2 done)_
 - [x] modularise TD components
