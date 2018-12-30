@@ -1,4 +1,3 @@
-- [ ] _ongoing_ split into files: synthdefs, library...
 - [ ] check if different postfixes from single control works, in allmap: `ctrlName = ctrlName + postfix`
 - [ ] test a patch with open stage control
 - [ ] add a check for `NetAddr.langPort == 57120`, if invalid add warning or something
