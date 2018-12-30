@@ -57,6 +57,7 @@ tagged: todo pass2
 - [ ] **architecture:** make a diagram of current library
 
 ### Done
+- [ ] _ongoing_ split into files: synthdefs, library...
 - [x] comment/refactor fall code _(1/2 done)_
 - [x] modularise TD components
 - [x] **TD:** fix error from empty parameter (was actually missing OSC in nodes...)
