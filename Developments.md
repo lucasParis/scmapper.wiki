@@ -3,7 +3,6 @@
 - [ ] test a patch with open stage control
 
 ### architecture
-- [ ] add a check for `NetAddr.langPort == 57120`, if invalid add warning or something
 - [ ] seperate the functionality from the osc listeners, for example save/load ...etc
 - [ ] split scmapper into multiple classes: group, parameter,
 - [ ] rewrite mapper to not have to specify everywhere `\group`
@@ -17,6 +16,7 @@
 - [ ] ctrlr loading menu - gather groups names in datastructure and send them automatically `.sendLoadData`. 
 - [ ] get a pfunc for parameter already created to assign a second time (doable by just storing pMap into variable?
 - [ ] new busMapping asMap Synthdef system (for min/max range and add to Pfunc?)
+- [ ] add a check for `NetAddr.langPort == 57120`, if invalid add warning or something
 
 tagged: todo pass2
 - [ ] presets, modifiable preset directory, don't hardcode
