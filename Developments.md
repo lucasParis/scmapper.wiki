@@ -1,6 +1,13 @@
 ### SCM devs
+- [ ] add ID / ID overlap
+- [ ] add collect to OSC
+- [ ] **routing** pattern chainProxyFX
+- [ ] **routing** group bus
+- [ ] **routing** master bus
+- [ ] **routing** sideways ctrl connections (pbind -> proxy, proxy -> pbind, proxy -> proxy...)
+- [ ] configurable variables for pattern (quant, fadein/out)
 - [ ] add fadeout synthdef for pbind bus player free
-- [ ] should controls be in group or pattern? (how do the two layers interact/share functionality)
+- [ ] should controls be in group or pattern? (how do the two layers interact/share functionality?) operate metactrl at both levels
 
 ### Tests
 - [ ] check if different postfixes from single control works, in allmap: `ctrlName = ctrlName + postfix`
