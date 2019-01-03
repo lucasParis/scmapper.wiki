@@ -1,8 +1,8 @@
 ### SCM devs
-- [ ] have SCMproxy and SCMpattern be polymorphic
+- [ ] have SCMproxy and SCMpattern be polymorphic and in a single list?
+- [ ] add/tweak collect to OSC (rewrite TD receive mecanisms)
+- [ ] add ID / ID overlap (multiple instrument per pattern replyID? -> all good, with ppar it's seperated)
 - [ ] noteFX and synthlib, upload to separate git?
-- [ ] add ID / ID overlap
-- [ ] add collect to OSC
 - [ ] add `getCtrl`, `getPattern`, `getProxy`
 - [ ] **routing** pattern chainProxyFX
 - [ ] **routing** group bus
