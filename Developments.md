@@ -1,3 +1,7 @@
+### SCM devs
+- [ ] add fadeout synthdef for pbind bus player free
+- [ ] should controls be in group or pattern? (how do the two layers interact/share functionality)
+
 ### Tests
 - [ ] check if different postfixes from single control works, in allmap: `ctrlName = ctrlName + postfix`
 - [ ] test a patch with open stage control
