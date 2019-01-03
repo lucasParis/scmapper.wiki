@@ -9,6 +9,16 @@
 - [ ] add fadeout synthdef for pbind bus player free
 - [ ] should controls be in group or pattern? (how do the two layers interact/share functionality?) operate metactrl at both levels
 
+### metactrl
+
+- [ ] **metactrl:** interpolating through preset list, with deviation
+- [ ] **metactrl:** action button, accumulates actions for simulteanous execution
+- [ ] **metactrl:** shiftall up/down, randomize all
+- [ ] **metactrl:** automatic trajectory (different easings) over X time
+- [ ] **metactrl:** represent all controls as XY or single multifader
+- [ ] **metactrl:** load presets in fractional steps, with fader weight or in sequence (one parameter delayed from the last)
+- [ ] **metactrl:** lag ctrls
+
 ### Tests
 - [ ] check if different postfixes from single control works, in allmap: `ctrlName = ctrlName + postfix`
 - [ ] test a patch with open stage control
@@ -28,6 +38,8 @@
 - [ ] get a pfunc for parameter already created to assign a second time (doable by just storing pMap into variable?
 - [ ] new busMapping asMap Synthdef system (for min/max range and add to Pfunc?)
 - [ ] add a check for `NetAddr.langPort == 57120`, if invalid add warning or something
+- [ ] **architecture:** make a diagram of current library
+
 
 tagged: todo pass2
 - [ ] presets, modifiable preset directory, don't hardcode
@@ -54,16 +66,6 @@ tagged: todo pass2
 - [ ] generic mixing/sculpting fx: lowpass, reverb... etc
 - [ ] automatically generate UI
 
-### metactrl
-
-- [ ] **metactrl:** interpolating through preset list, with deviation
-- [ ] **metactrl:** action button, accumulates actions for simulteanous execution
-- [ ] **metactrl:** shiftall up/down, randomize all
-- [ ] **metactrl:** automatic trajectory (different easings) over X time
-- [ ] **metactrl:** represent all controls as XY or single multifader
-- [ ] **metactrl:** load presets in fractional steps, with fader weight or in sequence (one parameter delayed from the last)
-- [ ] **metactrl:** lag ctrls
-- [ ] **architecture:** make a diagram of current library
 
 ### Done
 - [x] does mapping a bus work with multichannel osc value? `pgroups[pGroupName][\ctrls][ctrlName][\bus].set(defaultValue.linlin(0,1,minMap,maxMap));//set default value, can it be array?`
