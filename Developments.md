@@ -1,5 +1,5 @@
 ### SCM devs
-- [ ] have SCMproxy and SCMpattern be polymorphic and in a single list?
+- [ ] controllers feedback
 - [ ] add/tweak collect to OSC (rewrite TD receive mecanisms)
 - [ ] add ID / ID overlap (multiple instrument per pattern replyID? -> all good, with ppar it's seperated)
 - [ ] noteFX and synthlib, upload to separate git?
@@ -11,7 +11,7 @@
 - [ ] configurable variables for pattern (quant, fadein/out)
 - [ ] add fadeout synthdef for pbind bus player free
 - [ ] should controls be in group or pattern? (how do the two layers interact/share functionality?) operate metactrl at both levels
-- [ ] controllers feedback
+- [ ] neh - have SCMproxy and SCMpattern be polymorphic and in a single list?
 
 ### metactrl
 
