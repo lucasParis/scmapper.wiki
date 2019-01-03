@@ -1,4 +1,5 @@
 ### SCM devs
+- [ ] noteFX and synthlib, upload to separate git?
 - [ ] add ID / ID overlap
 - [ ] add collect to OSC
 - [ ] add `getCtrl`, `getPattern`, `getProxy`
