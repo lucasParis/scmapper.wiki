@@ -20,6 +20,7 @@
 - [ ] **metactrl:** represent all controls as XY or single multifader
 - [ ] **metactrl:** load presets in fractional steps, with fader weight or in sequence (one parameter delayed from the last)
 - [ ] **metactrl:** lag ctrls
+- [ ] **ctrlrs:** for only feedback for osc, for midi mapping solutions??
 
 ### Tests
 - [ ] check if different postfixes from single control works, in allmap: `ctrlName = ctrlName + postfix`
