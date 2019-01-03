@@ -1,6 +1,7 @@
 ### SCM devs
 - [ ] add ID / ID overlap
 - [ ] add collect to OSC
+- [ ] add `getCtrl`, `getPattern`, `getProxy`
 - [ ] **routing** pattern chainProxyFX
 - [ ] **routing** group bus
 - [ ] **routing** master bus
