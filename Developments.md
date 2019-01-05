@@ -1,21 +1,21 @@
 ### SCM devs
-- [ ] fix bus/pattern play/stop with fadeout
-- [ ] configurable variables for pattern (quant, fadein/out)
-- [ ] add fadeout synthdef for pbind bus player free
-
 - [ ] add/tweak collect to OSC (rewrite TD receive mecanisms)
 - [ ] add ID / ID overlap (multiple instrument per pattern replyID? -> all good, with ppar it's seperated)
 - [ ] noteFX and synthlib, upload to separate git?
 - [ ] add , `getPattern`, `getProxy`
+- [ ] **metactrl** start with jump, presets, and moveall up/down
 - [ ] **routing** pattern chainProxyFX
 - [ ] **routing** group bus
 - [ ] **routing** master bus
 - [ ] **routing** sideways ctrl connections (pbind -> proxy, proxy -> pbind, proxy -> proxy...)
 - [ ] should controls be in group or pattern? (how do the two layers interact/share functionality?) operate metactrl at both levels
+- [ ] configurable variables for pattern (quant, fadein/out)
+- [ ] bus starts playing a bit too early, quantize synth start with pmono? (not too bad if bus is silent)
+- [ ] add fadeout synth for pbind bus player free
 - [ ] neh - have SCMproxy and SCMpattern be polymorphic and in a single list?
 - [x] controllers feedback
 - [x] add `getCtrl`
-
+- [x] fix bus/pattern play/stop
 ### metactrl
 
 - [ ] **metactrl:** interpolating through preset list, with deviation
