@@ -1,13 +1,13 @@
 ### SCM devs
-- [ ] add/tweak collect to OSC (rewrite TD receive mecanisms)
-- [ ] add ID / ID overlap (multiple instrument per pattern replyID? -> all good, with ppar it's seperated)
-- [ ] noteFX and synthlib, upload to separate git?
-- [ ] add , `getPattern`, `getProxy`
-- [ ] **metactrl** start with jump, presets, and moveall up/down
 - [ ] **routing** pattern chainProxyFX
 - [ ] **routing** group bus
 - [ ] **routing** master bus
 - [ ] **routing** sideways ctrl connections (pbind -> proxy, proxy -> pbind, proxy -> proxy...)
+- [ ] add/tweak collect to OSC (rewrite TD receive mecanisms)
+- [ ] **TD** add ID / ID overlap (multiple instrument per pattern replyID? -> all good, with ppar it's seperated)
+- [ ] noteFX and synthlib, upload to separate git?
+- [ ] add , `getPattern`, `getProxy`
+- [ ] **metactrl** start with jump, presets, and moveall up/down
 - [ ] should controls be in group or pattern? (how do the two layers interact/share functionality?) operate metactrl at both levels
 - [ ] configurable variables for pattern (quant, fadein/out)
 - [ ] bus starts playing a bit too early, quantize synth start with pmono? (not too bad if bus is silent)
