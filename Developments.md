@@ -1,6 +1,5 @@
 ### SCM devs
-- [ ] **routing** configurable channels for the project
-- [ ] **routing** pattern chainProxyFX
+- [ ] **routing** configurable channels for the project (incidence on chainProxy)
 - [ ] **routing** group bus
 - [ ] **routing** master bus
 - [ ] **routing** sideways ctrl connections (pbind -> proxy, proxy -> pbind, proxy -> proxy...)
@@ -17,6 +16,7 @@
 - [x] controllers feedback
 - [x] add `getCtrl`
 - [x] fix bus/pattern play/stop
+- [x] **routing** pattern chainProxyFX
 ### metactrl
 
 - [ ] **metactrl:** interpolating through preset list, with deviation
