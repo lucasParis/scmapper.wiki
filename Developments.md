@@ -1,4 +1,5 @@
 ### SCM devs
+- [ ] **routing** configurable channels for the project
 - [ ] **routing** pattern chainProxyFX
 - [ ] **routing** group bus
 - [ ] **routing** master bus
