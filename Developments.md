@@ -1,5 +1,5 @@
 ### SCM devs
-- [ ] **routing** configurable channels for the project (incidence on chainProxy)
+- [ ] **routing** configurable multichannels for the project (for quad...) (incidence on chainProxy)
 - [ ] **routing** group bus
 - [ ] **routing** master bus
 - [ ] **routing** sideways ctrl connections (pbind -> proxy, proxy -> pbind, proxy -> proxy...)
