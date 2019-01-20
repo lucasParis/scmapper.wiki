@@ -1,12 +1,12 @@
 ### SCM devs
-- [ ] **routing** configurable multichannels for the project (for quad...) (incidence on chainProxy)
 - [ ] **routing** group bus
 - [ ] **routing** master bus
+- [ ] **routing** configurable multichannels for the project (for quad...) (incidence on chainProxy)
 - [ ] **routing** sideways ctrl connections (pbind -> proxy, proxy -> pbind, proxy -> proxy...)
-- [ ] add/tweak collect to OSC (rewrite TD receive mecanisms)
+- [ ] **TD** add/tweak collect to OSC (rewrite TD receive mecanisms)
 - [ ] **TD** add ID / ID overlap (multiple instrument per pattern replyID? -> all good, with ppar it's seperated)
 - [ ] noteFX and synthlib, upload to separate git?
-- [ ] add , `getPattern`, `getProxy`
+- [ ] add `getPattern`, `getProxy`
 - [ ] **metactrl** start with jump, presets, and moveall up/down
 - [ ] should controls be in group or pattern? (how do the two layers interact/share functionality?) operate metactrl at both levels
 - [ ] configurable variables for pattern (quant, fadein/out)
