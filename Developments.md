@@ -3,7 +3,7 @@
 looking for ability to create a complex chain, for example: pbind-> proxyFX -> groupFX -> masterFX.
 There is a recuring structure with group/bus fx, that SCMproxy is a good candidate for, reutilizing it but not going too far from the original use?
 And also some sideways connections, share control or audio signals between generators to cross-modulate.
-There is also the idea to be able to replace group/master mixing tools live
+There is also the idea to be able to replace group/master generic mixing tools live
 
 ### SCM devs
 - [ ] **routing** group bus
