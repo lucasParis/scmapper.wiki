@@ -1,3 +1,8 @@
+### routing concepts
+
+looking for ability to create a complex chain, for example: pbind-> proxyFX -> groupFX -> masterFX.
+And also some sideways connections, share control or audio signals between generators to cross-modulate.
+
 ### SCM devs
 - [ ] **routing** group bus
 - [ ] **routing** master bus
@@ -85,3 +90,5 @@ tagged: todo pass2
 - [x] add`~mapper.newIDAlt(\group, channels, alternations, \instrument)` `Pseq(~mapper.newID(\test, 4, \l1_simpleSines).clump(2), inf)`
 - [x] remove `+/+` everywhere, buggy on windows
 - [x] port changes done on PC
+
+
