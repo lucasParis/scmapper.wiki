@@ -6,7 +6,6 @@ And also some sideways connections, share control or audio signals between gener
 There is also the idea to be able to replace group/master generic mixing tools live
 
 ### SCM devs
-- [ ] **routing** group bus
 - [ ] **routing** master bus
 - [ ] **routing** configurable multichannels for the project (for quad...) (incidence on chainProxy)
 - [ ] **routing** sideways ctrl connections (pbind -> proxy, proxy -> pbind, proxy -> proxy...)
@@ -20,6 +19,7 @@ There is also the idea to be able to replace group/master generic mixing tools l
 - [ ] bus starts playing a bit too early, quantize synth start with pmono? (not too bad if bus is silent)
 - [ ] add fadeout synth for pbind bus player free
 - [ ] neh - have SCMproxy and SCMpattern be polymorphic and in a single list?
+- [x] **routing** group bus
 - [x] controllers feedback
 - [x] add `getCtrl`
 - [x] fix bus/pattern play/stop
