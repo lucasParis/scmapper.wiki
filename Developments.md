@@ -7,6 +7,7 @@ There is also the idea to be able to replace group/master generic mixing tools l
 
 ### SCM devs
 - [ ] **routing** master bus
+- [ ] **routing** bug chase
 - [ ] **routing** configurable multichannels for the project (for quad...) (incidence on chainProxy)
 - [ ] **routing** sideways ctrl connections (pbind -> proxy, proxy -> pbind, proxy -> proxy...)
 - [ ] **TD** add/tweak collect to OSC (rewrite TD receive mecanisms)
