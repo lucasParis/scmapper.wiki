@@ -6,6 +6,8 @@ And also some sideways connections, share control or audio signals between gener
 There is also the idea to be able to replace group/master generic mixing tools live
 
 ### SCM devs
+- [ ] **routing** add functional bus fadeout/in synth
+- [ ] **routing** clean up bussing on group and master level
 - [ ] **routing** master bus
 - [ ] **routing** bug chase
 - [ ] **routing** configurable multichannels for the project (for quad...) (incidence on chainProxy)
@@ -93,4 +95,3 @@ tagged: todo pass2
 - [x] add`~mapper.newIDAlt(\group, channels, alternations, \instrument)` `Pseq(~mapper.newID(\test, 4, \l1_simpleSines).clump(2), inf)`
 - [x] remove `+/+` everywhere, buggy on windows
 - [x] port changes done on PC
-
