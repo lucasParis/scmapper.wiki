@@ -2,7 +2,7 @@
 
 - [ ] **routing** test configurable multichannels for the project (for quad...) (incidence on chainProxy)
 - [x] **TD** add/tweak collect to OSC (rewrite TD receive mecanisms)
-- [ ] **TD** eventToTD multiple instruments in same group?
+- [ ] **TD** eventToTD multiple instruments in same group? add pattern name?
 - [ ] **TD** add ID / ID overlap (multiple instrument per pattern replyID? -> all good, with ppar it's seperated)
 - [ ] **metactrl** start with jump, presets, and moveall up/down
 - [ ] **routing** add listen?
