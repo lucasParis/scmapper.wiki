@@ -11,6 +11,7 @@ Outputs need to be unified right now. Group, pattern and proxy should all have t
 - [ ] release fade synth
 - [ ] setup empty master/groupFX to be replaced
 - [ ] **routing** bug chase/global testing/sketches
+- [ ] **routing** split routing into groupFX?
 - [ ] **routing** test configurable multichannels for the project (for quad...) (incidence on chainProxy)
 - [ ] **routing** sideways ctrl connections (pbind -> proxy, proxy -> pbind, proxy -> proxy...)
 - [ ] **TD** add/tweak collect to OSC (rewrite TD receive mecanisms)
