@@ -4,6 +4,7 @@
 - [ ] **TD** add ID / ID overlap (multiple instrument per pattern replyID? -> all good, with ppar it's seperated)
 - [ ] **metactrl** start with jump, presets, and moveall up/down
 - [ ] **routing** add listen?
+- [ ] **routing** cleanup routing/groups hierachy
 - [ ] **routing** setup empty master/groupFX to be replaced
 - [ ] **routing** bug chase/global testing/sketches
 - [ ] **routing** sideways ctrl connections (pbind -> proxy, proxy -> pbind, proxy -> proxy...)
