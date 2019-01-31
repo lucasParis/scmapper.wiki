@@ -4,7 +4,6 @@
 - [ ] **TD** add/tweak collect to OSC (rewrite TD receive mecanisms)
 - [ ] **TD** add ID / ID overlap (multiple instrument per pattern replyID? -> all good, with ppar it's seperated)
 - [ ] **metactrl** start with jump, presets, and moveall up/down
-- [ ] **routing** split routing into groupFX?
 - [ ] **routing** add listen?
 - [ ] **routing** setup empty master/groupFX to be replaced
 - [ ] **routing** bug chase/global testing/sketches
@@ -24,8 +23,9 @@
 - [x] add `getCtrl`
 - [x] fix bus/pattern play/stop
 - [x] **routing** pattern chainProxyFX
-### metactrl
+- [x] **routing** split routing into groupFX?
 
+### metactrl
 - [ ] **metactrl:** interpolating through preset list, with deviation
 - [ ] **metactrl:** action button, accumulates actions for simulteanous execution
 - [ ] **metactrl:** shiftall up/down, randomize all
