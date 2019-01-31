@@ -1,5 +1,5 @@
 ### SCM devs
-- [ ] release fade synth
+
 - [ ] **routing** test configurable multichannels for the project (for quad...) (incidence on chainProxy)
 - [ ] **TD** add/tweak collect to OSC (rewrite TD receive mecanisms)
 - [ ] **TD** add ID / ID overlap (multiple instrument per pattern replyID? -> all good, with ppar it's seperated)
@@ -15,6 +15,7 @@
 - [ ] bus starts playing a bit too early, quantize synth start with pmono? (not too bad if bus is silent)
 - [ ] add fadeout synth for pbind bus player free
 - [ ] neh - have SCMproxy and SCMpattern be polymorphic and in a single list?
+- [x] release fade synth
 - [x] **routing** clean up bussing on group and master level
 - [x] **routing** group bus
 - [x] **routing** master bus
