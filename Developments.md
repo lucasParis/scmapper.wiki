@@ -14,6 +14,7 @@ Outputs need to be unified right now. Group, pattern and proxy should all have t
 - [ ] **TD** add ID / ID overlap (multiple instrument per pattern replyID? -> all good, with ppar it's seperated)
 - [ ] **metactrl** start with jump, presets, and moveall up/down
 - [ ] **routing** split routing into groupFX?
+- [ ] **routing** add listen?
 - [ ] **routing** setup empty master/groupFX to be replaced
 - [ ] **routing** bug chase/global testing/sketches
 - [ ] **routing** sideways ctrl connections (pbind -> proxy, proxy -> pbind, proxy -> proxy...)
