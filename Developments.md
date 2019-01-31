@@ -8,11 +8,9 @@ There is also the idea to be able to replace group/master generic mixing tools l
 Outputs need to be unified right now. Group, pattern and proxy should all have the same output via bus system
 
 ### SCM devs
-- [ ] **routing** add functional bus fadeout/in synth
-- [ ] **routing** clean up bussing on group and master level
-- [ ] **routing** master bus
-- [ ] **routing** bug chase
-- [ ] **routing** configurable multichannels for the project (for quad...) (incidence on chainProxy)
+- [ ] setup empty master/groupFX to be replaced
+- [ ] **routing** bug chase/global testing/sketches
+- [ ] **routing** test configurable multichannels for the project (for quad...) (incidence on chainProxy)
 - [ ] **routing** sideways ctrl connections (pbind -> proxy, proxy -> pbind, proxy -> proxy...)
 - [ ] **TD** add/tweak collect to OSC (rewrite TD receive mecanisms)
 - [ ] **TD** add ID / ID overlap (multiple instrument per pattern replyID? -> all good, with ppar it's seperated)
@@ -24,7 +22,10 @@ Outputs need to be unified right now. Group, pattern and proxy should all have t
 - [ ] bus starts playing a bit too early, quantize synth start with pmono? (not too bad if bus is silent)
 - [ ] add fadeout synth for pbind bus player free
 - [ ] neh - have SCMproxy and SCMpattern be polymorphic and in a single list?
+- [x] **routing** clean up bussing on group and master level
 - [x] **routing** group bus
+- [x] **routing** master bus
+- [x] **routing** add functional bus fadeout/in synth
 - [x] controllers feedback
 - [x] add `getCtrl`
 - [x] fix bus/pattern play/stop
