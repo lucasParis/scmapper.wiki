@@ -1,8 +1,7 @@
 ### SCM devs
 
 - [ ] **routing** test configurable multichannels for the project (for quad...) (incidence on chainProxy)
-- [x] **TD** add/tweak collect to OSC (rewrite TD receive mecanisms)
-- [ ] **TD** eventToTD multiple instruments in same group? add pattern name?
+- [ ] **TD** test sendReply synths
 - [ ] **TD** add ID / ID overlap (multiple instrument per pattern replyID? -> all good, with ppar it's seperated)
 - [ ] **metactrl** start with jump, presets, and moveall up/down
 - [ ] **routing** add listen?
@@ -13,10 +12,14 @@
 - [ ] add `getPattern`, `getProxy`
 - [ ] should controls be in group or pattern? (how do the two layers interact/share functionality?) operate metactrl at both levels
 - [ ] configurable variables for pattern (quant, fadein/out)
-- [ ] bus starts playing a bit too early, quantize synth start with pmono? (not too bad if bus is silent)
-- [ ] add fadeout synth for pbind bus player free
+
+
 - [ ] neh - have SCMproxy and SCMpattern be polymorphic and in a single list?
+- [x] **TD** add/tweak collect to OSC (rewrite TD receive mecanisms)
+- [x] bus starts playing a bit too early, quantize synth start with pmono? (not too bad if bus is silent)
+- [x] **TD** code sendSignal
 - [x] release fade synth
+- [x] add fadeout synth for pbind bus player free
 - [x] **routing** clean up bussing on group and master level
 - [x] **routing** group bus
 - [x] **routing** master bus
@@ -26,6 +29,7 @@
 - [x] fix bus/pattern play/stop
 - [x] **routing** pattern chainProxyFX
 - [x] **routing** split routing into groupFX?
+- [x] **TD** eventToTD multiple instruments in same group? add pattern name?
 
 ### metactrl
 - [ ] **metactrl:** interpolating through preset list, with deviation
