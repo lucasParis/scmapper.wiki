@@ -3,17 +3,13 @@
 - [ ] **TD** efficient preset interpolation
 - [ ] **TD** add ID / ID overlap (multiple instrument per pattern replyID? -> all good, with ppar it's seperated)
 - [ ] **metactrl** start with jump, presets, and moveall up/down
+- [ ] **routing** bug chase/global testing/sketches
 - [ ] **routing** add listen?
 - [ ] **routing** cleanup routing/groups hierachy
-- [ ] **routing** setup empty master/groupFX to be replaced
-- [ ] **routing** bug chase/global testing/sketches
 - [ ] **routing** sideways ctrl connections (pbind -> proxy, proxy -> pbind, proxy -> proxy...)
-- [ ] noteFX and synthlib, upload to separate git?
-- [ ] add `getPattern`, `getProxy`
-- [ ] should controls be in group or pattern? (how do the two layers interact/share functionality?) operate metactrl at both levels
 - [ ] configurable variables for pattern (quant, fadein/out)
-- [ ] neh - have SCMproxy and SCMpattern be polymorphic and in a single list?
-
+- [ ] add `getPattern`, `getProxy`
+- [ ] **routing** setup empty master/groupFX to be replaced
 - [x] **ctrl** on set send to TD
 - [x] **TD** test sendReply synths
 - [x] **routing** test configurable multichannels for the project (for quad...) (incidence on chainProxy)
@@ -32,6 +28,8 @@
 - [x] **routing** pattern chainProxyFX
 - [x] **routing** split routing into groupFX?
 - [x] **TD** eventToTD multiple instruments in same group? add pattern name?
+- [x] noteFX and synthlib, upload to separate git? nope
+- [x] neh - have SCMproxy and SCMpattern be polymorphic and in a single list?
 
 ### metactrl
 - [ ] **metactrl:** interpolating through preset list, with deviation
@@ -42,6 +40,7 @@
 - [ ] **metactrl:** load presets in fractional steps, with fader weight or in sequence (one parameter delayed from the last)
 - [ ] **metactrl:** lag ctrls
 - [ ] **ctrlrs:** for only feedback for osc, for midi mapping solutions??
+- [ ] should controls be in group or pattern? (how do the two layers interact/share functionality?) operate metactrl at both levels
 
 ### Tests
 - [ ] check if different postfixes from single control works, in allmap: `ctrlName = ctrlName + postfix`
