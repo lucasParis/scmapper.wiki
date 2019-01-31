@@ -1,5 +1,6 @@
 ### SCM devs
 - [ ] **TD** iteration voices
+- [ ] **TD** efficient preset interpolation
 - [ ] **TD** add ID / ID overlap (multiple instrument per pattern replyID? -> all good, with ppar it's seperated)
 - [ ] **metactrl** start with jump, presets, and moveall up/down
 - [ ] **routing** add listen?
