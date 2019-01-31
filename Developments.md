@@ -8,6 +8,7 @@ There is also the idea to be able to replace group/master generic mixing tools l
 Outputs need to be unified right now. Group, pattern and proxy should all have the same output via bus system
 
 ### SCM devs
+- [ ] release fade synth
 - [ ] setup empty master/groupFX to be replaced
 - [ ] **routing** bug chase/global testing/sketches
 - [ ] **routing** test configurable multichannels for the project (for quad...) (incidence on chainProxy)
