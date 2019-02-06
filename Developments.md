@@ -1,5 +1,6 @@
 ### SCM devs
 - [ ] should menu items be SCMctrl? for future preset/synchro etc...
+- [ ] test dual controller
 - [ ] **TD** how to add trigger (from sendTrigger)
 - [ ] **TD** iteration voices
 - [ ] **TD** efficient preset interpolation
