@@ -12,8 +12,6 @@
 - [ ] configurable variables for pattern (quant, fadein/out)
 - [ ] add `getPattern`, `getProxy`
 - [ ] **routing** setup empty master/groupFX to be replaced
-
-
 - [x] **ctrl** on set send to TD
 - [x] **TD** test sendReply synths
 - [x] **routing** test configurable multichannels for the project (for quad...) (incidence on chainProxy)
