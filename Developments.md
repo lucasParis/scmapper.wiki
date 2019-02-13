@@ -4,7 +4,6 @@
 - [ ] **TD** how to add trigger (from sendTrigger)
 - [ ] **TD** iteration voices
 - [ ] **TD** efficient preset interpolation
-- [ ] **TD** add ID / ID overlap (multiple instrument per pattern replyID? -> all good, with ppar it's seperated)
 - [ ] **metactrl** start with jump, presets, and moveall up/down
 - [ ] **routing** bug chase/global testing/sketches
 - [ ] **routing** add listen?
@@ -13,6 +12,8 @@
 - [ ] configurable variables for pattern (quant, fadein/out)
 - [ ] add `getPattern`, `getProxy`
 - [ ] **routing** setup empty master/groupFX to be replaced
+
+
 - [x] **ctrl** on set send to TD
 - [x] **TD** test sendReply synths
 - [x] **routing** test configurable multichannels for the project (for quad...) (incidence on chainProxy)
@@ -31,6 +32,7 @@
 - [x] **routing** pattern chainProxyFX
 - [x] **routing** split routing into groupFX?
 - [x] **TD** eventToTD multiple instruments in same group? add pattern name?
+- [x] **TD** add ID / ID overlap (multiple instrument per pattern replyID? -> all good, with ppar it's seperated)
 - [x] noteFX and synthlib, upload to separate git? nope
 - [x] neh - have SCMproxy and SCMpattern be polymorphic and in a single list?
 
