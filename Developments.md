@@ -1,10 +1,11 @@
 ### TouchDesigner
 - [ ] **TD:** add template for iteration voices
 - [ ] **TD:** optimize morphing presets, use internal memory and chops (efficient preset interpolation)
-- [ ] **TD** how to add trigger (from sendTrigger)
+- [ ] save TD trigger receiving to library
 
 ### Routing
 - [ ] add listen?
+- [ ] generic bus FX applies to all modules? replacable live (per module?)?
 - [ ] cleanup routing/groups hierachy
 - [ ] sideways ctrl connections (pbind -> proxy, proxy -> pbind, proxy -> proxy...)
 - [ ] bug chase/global testing/sketches
@@ -52,6 +53,7 @@
 - [ ] ctrlr loading menu - gather groups names in datastructure and send them automatically `.sendLoadData`. 
 
 ### Done
+- [x] **TD** how to add trigger (from sendTrigger)
 - [x] **ctrl** on set send to TD
 - [x] **TD** test sendReply synths
 - [x] **routing** test configurable multichannels for the project (for quad...) (incidence on chainProxy)
