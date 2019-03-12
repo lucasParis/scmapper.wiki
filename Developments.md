@@ -18,6 +18,12 @@
 - [ ] configurable variables for pattern (quant, fadein/out)
 - [ ] add `getPattern`, `getProxy`
 
+### bug & cleanup
+- [ ] stopping proxies when creating them
+- [ ] multiipad x y z and physics bug 
+- [ ] better start stop workshop and master structure
+- [ ] finer tempo control range
+
 
 ### metactrl
 - [ ] **metactrl:** interpolating through preset list, with deviation
