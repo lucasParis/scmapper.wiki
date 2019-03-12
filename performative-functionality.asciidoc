@@ -1,0 +1,8 @@
+how to make tools, more then making specific sequences, and how to home in on nice sequences by playing, also how to enrich and grow the tool by playing not programming.
+So that you want to play, you get the feeling through play that things are growing.
+
+- [ ] saving to file presets by playing (as much control as possible)
+- [ ] being able to play with those presets (dual levels of control, single param and global)
+- [ ] being able to automate a parameter's (or multiple) over a period of time
+- [ ] using pbinds as oneshot rifs (new SCMSubGroup? SCMoneshotPattern? or variation on SCMPattern)
+- [ ] using time based machine learning to generate transitions, to generate new sounds, to create meta controls 1 parameter to many parameters
