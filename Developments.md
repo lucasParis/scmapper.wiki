@@ -19,9 +19,8 @@
 - [ ] add `getPattern`, `getProxy`
 
 ### bug & cleanup
-- [ ] stopping proxies when creating them
 - [ ] multiipad x y z and physics bug 
-- [ ] better start stop workshop and master structure
+- [ ] better start stop workflow and master structure
 - [ ] finer tempo control range
 
 
@@ -59,6 +58,7 @@
 - [ ] ctrlr loading menu - gather groups names in datastructure and send them automatically `.sendLoadData`. 
 
 ### Done
+- [x] stopping proxies when creating them
 - [x] **TD** how to add trigger (from sendTrigger)
 - [x] **ctrl** on set send to TD
 - [x] **TD** test sendReply synths
