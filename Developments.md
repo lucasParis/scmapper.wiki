@@ -13,7 +13,6 @@
 
 ### SCM devs
 - [ ] should menu items be SCMctrl? for future preset/synchro etc...
-- [ ] test dual controller
 - [ ] **metactrl** start with jump, presets, and moveall up/down
 - [ ] configurable variables for pattern (quant, fadein/out)
 - [ ] add `getPattern`, `getProxy`
@@ -58,6 +57,7 @@
 - [ ] ctrlr loading menu - gather groups names in datastructure and send them automatically `.sendLoadData`. 
 
 ### Done
+- [x] test dual controller
 - [x] stopping proxies when creating them
 - [x] **TD** how to add trigger (from sendTrigger)
 - [x] **ctrl** on set send to TD
