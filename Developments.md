@@ -5,8 +5,6 @@
 - [ ] save TD trigger receiving to library
 
 ### Routing
-- [ ] replace masterFX with SCMGroup structure, so all group functionality is automatically in the master
-- [ ] add listen?
 - [ ] generic bus FX applies to all modules? replacable live (per module?)?
 - [ ] cleanup routing/groups hierachy
 - [ ] sideways ctrl connections (pbind -> proxy, proxy -> pbind, proxy -> proxy...)
@@ -59,6 +57,8 @@
 - [ ] ctrlr loading menu - gather groups names in datastructure and send them automatically `.sendLoadData`. 
 
 ### Done
+- [x] replace masterFX with SCMGroup structure, so all group functionality is automatically in the master
+- [x] add listen?
 - [x] test dual controller
 - [x] stopping proxies when creating them
 - [x] **TD** how to add trigger (from sendTrigger)
