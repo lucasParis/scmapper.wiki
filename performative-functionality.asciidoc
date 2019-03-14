@@ -6,3 +6,8 @@ So that you want to play, you get the feeling through play that things are growi
 - [ ] being able to automate a parameter's (or multiple) over a period of time
 - [ ] using pbinds as oneshot rifs (new SCMSubGroup? SCMoneshotPattern? or variation on SCMPattern)
 - [ ] using time based machine learning to generate transitions, to generate new sounds, to create meta controls 1 parameter to many parameters
+- [ ] replacing proxys/more complex proxy setups
+
+How to have more control on macro structure
+- [ ] trajectories
+- [ ] defining performance shape at the beginning 
