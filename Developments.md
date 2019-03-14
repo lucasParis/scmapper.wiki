@@ -1,6 +1,7 @@
 ### TouchDesigner
 - [ ] **TD:** add template for iteration voices
 - [ ] **TD:** optimize morphing presets, use internal memory and chops (efficient preset interpolation)
+- [ ] test new td for python efficiency
 - [ ] save TD trigger receiving to library
 
 ### Routing
