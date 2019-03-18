@@ -11,6 +11,7 @@
 - [ ] should controls be in group or pattern? (how do the two layers interact/share functionality?) operate metactrl at both levels, setup groups for splitting parameters
 
 ### Lemur
+- [ ] transfer mixer effects/volume to a generic bus fx applies to all
 - [ ] everthing on one page, one menu?, good show/hide management
 - [ ] dynamic mixer, only show currently playing module? (not good to prepare transitions)
 - [ ] a
