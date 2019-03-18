@@ -1,29 +1,6 @@
-### TouchDesigner
-- [ ] **TD:** add template for iteration voices
-- [ ] **TD:** optimize morphing presets, use internal memory and chops (efficient preset interpolation)
-- [ ] test new td for python efficiency
-- [ ] save TD trigger receiving to library
-
-### Routing
-- [ ] generic bus FX applies to all modules? replacable live (per module?)?
-- [ ] cleanup routing/groups hierachy
-- [ ] sideways ctrl connections (pbind -> proxy, proxy -> pbind, proxy -> proxy...)
-- [ ] bug chase/global testing/sketches
-- [ ] **routing** setup empty master/groupFX to be replaced
-
-### SCM devs
-- [ ] should menu items be SCMctrl? for future preset/synchro etc...
-- [ ] **metactrl** start with jump, presets, and moveall up/down
-- [ ] configurable variables for pattern (quant, fadein/out)
-- [ ] add `getPattern`, `getProxy`
-
-### bug & cleanup
-- [ ] multiipad x y z and physics bug 
-- [ ] better start stop workflow and master structure
-- [ ] finer tempo control range
-
-
 ### metactrl
+- [ ] test feedback of a list, ctrl might need *
+- [ ] start with preset and jump (unify the two?)
 - [ ] **metactrl:** interpolating through preset list, with deviation
 - [ ] **metactrl:** action button, accumulates actions for simulteanous execution
 - [ ] **metactrl:** shiftall up/down, randomize all
@@ -32,31 +9,64 @@
 - [ ] **metactrl:** load presets in fractional steps, with fader weight or in sequence (one parameter delayed from the last)
 - [ ] **metactrl:** lag ctrls
 - [ ] **ctrlrs:** for only feedback for osc, for midi mapping solutions??
-- [ ] should controls be in group or pattern? (how do the two layers interact/share functionality?) operate metactrl at both levels
+- [ ] should controls be in group or pattern? (how do the two layers interact/share functionality?) operate metactrl at both levels, setup groups for splitting parameters
+
+### Lemur
+- [ ] everthing on one page, one menu?, good show/hide management
+- [ ] dynamic mixer, only show currently playing module? (not good to prepare transitions)
+- [ ]
+
+### SCM devs
+- [ ] new functionality: multistream pattern play/stop
+- [ ] easy pattern playing stopping
+- [ ] proxy replacement /layering
+- [ ] should menu items be SCMctrl? for future preset/synchro etc...
+- [ ] **metactrl** start with jump, presets, and moveall up/down
+- [ ] configurable variables for pattern (quant, fadein/out) (set by menu)
+- [ ] add `getPattern`, `getProxy`
+
+### TouchDesigner
+- [ ] **TD:** add template for iteration voices
+- [ ] **TD:** optimize morphing presets, use internal memory and chops (efficient preset interpolation)
+- [ ] test new td for python efficiency
+- [ ] save TD trigger receiving to library
+
+### Routing
+- [ ] sideways ctrl connections (pbind -> proxy, proxy -> pbind, proxy -> proxy...)
+- [ ] cleanup routing/groups hierachy
+- [ ] **routing** setup empty master/groupFX to be replaced
+- [ ] generic bus FX applies to all modules? replacable live (per module?)?
+- [ ] autocreate control busses for pattern sequences? -> or only wanted ones
+
+
+
+### bug & cleanup
+- [ ] better start stop workflow and master structure
+- [ ] finer tempo control range
 
 ### Tests
 - [ ] test a patch with open stage control
 
 ### architecture
+- [ ] *modularity* sending audio between groups
+- [ ] ability to map a function to a button (for complex changes or controlling other stuff...)
+- [ ] make a universal set function, for preset load, osc, midi... etc
+- [ ] rewrite hardware midi mapping system
+- [ ] presets, modifiable preset directory, don't hardcode
 - [ ] editor shortcut to automagically get arguments of current UGEN and default values and write them all out
 - [ ] for replyID, find a way to reduce array size if voice count is reduced?
-- [ ] autocreate control busses for pattern sequences? -> or only wanted ones
-- [ ] rewrite hardware mapping system
 - [ ] multiple notefx chaining
 - [ ] generic mixing/sculpting fx: lowpass, reverb... etc
 - [ ] automatically generate UI
-- [ ] presets, modifiable preset directory, don't hardcode
-- [ ] unmap twister if it's getting remapped
-- [ ] synchronise touchdesigner play/stop with controllers
-- [ ] ability to map a function to a button (for complex changes or controlling other stuff...)
-- [ ] add variable for sendReply impulse frequency (currently 60)
 - [ ] **architecture:** make a diagram of current library
-- [ ] make a universal set function, for preset load, osc, midi... etc
 - [ ] go through all places where `ctrlrs` is used and make it cross-compatible with open-stage-control and lemur
-- [ ] *modularity* sending audio between groups
-- [ ] ctrlr loading menu - gather groups names in datastructure and send them automatically `.sendLoadData`. 
+- [ ] ctrlr loading menu - gather groups names in datastructure and send them automatically `.sendLoadData`.
 
 ### Done
+- [x] add variable for sendReply impulse frequency (currently 60)
+- [x] synchronise touchdesigner play/stop with controllers
+- [x] multiipad x y z and physics bug
+- [x] bug chase/global testing/sketches
 - [x] replace masterFX with SCMGroup structure, so all group functionality is automatically in the master
 - [x] add listen?
 - [x] test dual controller
@@ -99,7 +109,7 @@
 - [x] make functions for play/stop/presets etc... for future UI and automatisation (seperate the functionality from the osc listeners, for example save/load ...etc)
 - [x] *modularity* add option to have multiple busses in one group
 - [x] *modularity* route everything to a master bus
-- [x] make it surround/quad capable 
+- [x] make it surround/quad capable
 - [x] get a pfunc for parameter already created to assign a second time (doable by just storing pMap into variable?
 - [x] new busMapping asMap Synthdef system (for min/max range and add to Pfunc?)
 - [x] add a check for `NetAddr.langPort == 57120`, if invalid add warning or something
