@@ -1,5 +1,4 @@
 ### metactrl
-- [ ] test feedback of a list, ctrl might need *
 - [ ] start with preset and jump (unify the two?)
 - [ ] **metactrl:** interpolating through preset list, with deviation
 - [ ] **metactrl:** action button, accumulates actions for simulteanous execution
@@ -63,6 +62,7 @@
 - [ ] ctrlr loading menu - gather groups names in datastructure and send them automatically `.sendLoadData`.
 
 ### Done
+- [x] test feedback of a list, ctrl might need *
 - [x] add variable for sendReply impulse frequency (currently 60)
 - [x] synchronise touchdesigner play/stop with controllers
 - [x] multiipad x y z and physics bug
