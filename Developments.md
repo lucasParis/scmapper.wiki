@@ -14,7 +14,7 @@
 ### Lemur
 - [ ] everthing on one page, one menu?, good show/hide management
 - [ ] dynamic mixer, only show currently playing module? (not good to prepare transitions)
-- [ ]
+- [ ] a
 
 ### SCM devs
 - [ ] new functionality: multistream pattern play/stop
