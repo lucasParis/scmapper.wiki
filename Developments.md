@@ -21,6 +21,7 @@
 - [ ] easy pattern playing stopping
 - [ ] proxy replacement /layering
 - [ ] should menu items be SCMctrl? for future preset/synchro etc...
+- [ ] triggering manually a pattern
 - [ ] **metactrl** start with jump, presets, and moveall up/down
 - [ ] configurable variables for pattern (quant, fadein/out) (set by menu)
 - [ ] add `getPattern`, `getProxy`
