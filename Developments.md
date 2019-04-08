@@ -1,3 +1,17 @@
+### SCM devs
+- [ ] triggering manually a pattern
+- [ ] basic routing
+- [ ] more patternFX
+- [ ] better UI feedback
+- [ ] **metactrl** start with jump, presets, and moveall up/down
+- [ ] easy pattern playing stopping
+- [ ] proxy replacement /layering
+- [ ] should menu items be SCMctrl? for future preset/synchro etc...
+- [ ] configurable variables for pattern (quant, fadein/out) (set by menu)
+- [ ] add `getPattern`, `getProxy`
+- [ ] new functionality: multistream pattern play/stop
+
+
 ### metactrl
 - [ ] start with preset and jump (unify the two?)
 - [ ] **metactrl:** interpolating through preset list, with deviation
@@ -16,15 +30,7 @@
 - [ ] dynamic mixer, only show currently playing module? (not good to prepare transitions)
 - [ ] a
 
-### SCM devs
-- [ ] new functionality: multistream pattern play/stop
-- [ ] easy pattern playing stopping
-- [ ] proxy replacement /layering
-- [ ] should menu items be SCMctrl? for future preset/synchro etc...
-- [ ] triggering manually a pattern
-- [ ] **metactrl** start with jump, presets, and moveall up/down
-- [ ] configurable variables for pattern (quant, fadein/out) (set by menu)
-- [ ] add `getPattern`, `getProxy`
+
 
 ### TouchDesigner
 - [ ] **TD:** add template for iteration voices
