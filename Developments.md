@@ -1,10 +1,7 @@
 ### SCM devs
-- [ ] triggering manually a pattern
 - [ ] basic routing
 - [ ] more patternFX
 - [ ] better UI feedback
-- [ ] **metactrl** start with jump, presets, and moveall up/down
-- [ ] easy pattern playing stopping
 - [ ] proxy replacement /layering
 - [ ] should menu items be SCMctrl? for future preset/synchro etc...
 - [ ] configurable variables for pattern (quant, fadein/out) (set by menu)
@@ -13,11 +10,9 @@
 
 
 ### metactrl
-- [ ] start with preset and jump (unify the two?)
 - [ ] **metactrl:** interpolating through preset list, with deviation
 - [ ] **metactrl:** action button, accumulates actions for simulteanous execution
 - [ ] **metactrl:** shiftall up/down, randomize all
-- [ ] **metactrl:** automatic trajectory (different easings) over X time
 - [ ] **metactrl:** represent all controls as XY or single multifader
 - [ ] **metactrl:** load presets in fractional steps, with fader weight or in sequence (one parameter delayed from the last)
 - [ ] **metactrl:** lag ctrls
@@ -26,16 +21,11 @@
 
 ### Lemur
 - [ ] transfer mixer effects/volume to a generic bus fx applies to all
-- [ ] everthing on one page, one menu?, good show/hide management
 - [ ] dynamic mixer, only show currently playing module? (not good to prepare transitions)
-- [ ] a
-
-
 
 ### TouchDesigner
 - [ ] **TD:** add template for iteration voices
 - [ ] **TD:** optimize morphing presets, use internal memory and chops (efficient preset interpolation)
-- [ ] test new td for python efficiency
 - [ ] save TD trigger receiving to library
 
 ### Routing
@@ -45,21 +35,15 @@
 - [ ] generic bus FX applies to all modules? replacable live (per module?)?
 - [ ] autocreate control busses for pattern sequences? -> or only wanted ones
 
-
-
 ### bug & cleanup
-- [ ] better start stop workflow and master structure
-- [ ] finer tempo control range
+
 
 ### Tests
 - [ ] test a patch with open stage control
 
 ### architecture
 - [ ] *modularity* sending audio between groups
-- [ ] ability to map a function to a button (for complex changes or controlling other stuff...)
-- [ ] make a universal set function, for preset load, osc, midi... etc
 - [ ] rewrite hardware midi mapping system
-- [ ] presets, modifiable preset directory, don't hardcode
 - [ ] editor shortcut to automagically get arguments of current UGEN and default values and write them all out
 - [ ] for replyID, find a way to reduce array size if voice count is reduced?
 - [ ] multiple notefx chaining
@@ -70,6 +54,18 @@
 - [ ] ctrlr loading menu - gather groups names in datastructure and send them automatically `.sendLoadData`.
 
 ### Done
+- [x] presets, modifiable preset directory, don't hardcode
+- [x] make a universal set function, for preset load, osc, midi... etc
+- [x] ability to map a function to a button (for complex changes or controlling other stuff...)
+- [x] better start stop workflow and master structure
+- [x] finer tempo control range
+- [x] test new td for python efficiency
+- [x] **metactrl:** automatic trajectory (different easings) over X time
+- [x] start with preset and jump (unify the two?)
+- [x] everthing on one page, one menu?, good show/hide management
+- [x] triggering manually a pattern
+- [x] **metactrl** start with jump, presets, and moveall up/down
+- [x] easy pattern playing stopping
 - [x] test feedback of a list, ctrl might need *
 - [x] add variable for sendReply impulse frequency (currently 60)
 - [x] synchronise touchdesigner play/stop with controllers
